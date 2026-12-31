@@ -1,5 +1,7 @@
 # The Bannai–Bannai–Stanton theorem in Lean 4
 
+[![Proof check](https://github.com/AntoineduFresne/Bannai-Bannai-Stanton_Theorem/actions/workflows/proof-check.yml/badge.svg?branch=main)](https://github.com/AntoineduFresne/Bannai-Bannai-Stanton_Theorem/actions/workflows/proof-check.yml)
+
 This repository contains a complete proof, written in Lean 4 with the library Mathlib, of a theorem of Bannai, Bannai and Stanton: a set of points in $\mathbb{R}^d$ whose pairwise distances take exactly $s$ values has at most $\binom{d+s}{s}$ elements. The proof follows the argument of [Petrov and Pohoata](https://doi.org/10.1090/proc/15231).
 
 This was my final project for the course *Formalising Mathematics in Lean* at ETH Zurich, in the autumn semester of 2025. I later updated it to Lean 4.31.0.
@@ -22,7 +24,7 @@ lake exe cache get
 lake build
 ```
 
-The proof contains no `sorry`, and it rests only on the three standard axioms of Lean.
+The proof contains no `sorry`, and it rests only on the three standard axioms of Lean. GitHub repeats this check after every change, and the badge at the top of this page shows the latest result.
 
 ## A possible simplification
 
