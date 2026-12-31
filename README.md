@@ -1,0 +1,29 @@
+# The Bannai–Bannai–Stanton theorem in Lean 4
+
+This repository contains a complete proof, written in Lean 4 with the library Mathlib, of a theorem of Bannai, Bannai and Stanton: a set of points in $\mathbb{R}^d$ whose pairwise distances take exactly $s$ values has at most $\binom{d+s}{s}$ elements. The proof follows the argument of [Petrov and Pohoata](https://doi.org/10.1090/proc/15231).
+
+This was my final project for the course *Formalising Mathematics in Lean* at ETH Zurich, in the autumn semester of 2025. I later updated it to Lean 4.31.0.
+
+## Contents
+
+- The file [`Project/bound_on_distance_set.lean`](Project/bound_on_distance_set.lean) contains the whole proof. The main theorem is `bannai_bannai_stanton_bound`.
+- The [project report](Formalisation_Bannai_Bannai_Stanton_Theorem_Report_tex.pdf) explains the structure of the proof. Its third section describes how I used AI models.
+
+## Checking the proof
+
+With `git` and [`elan`](https://github.com/leanprover/elan) installed, the following commands check the proof. The third one downloads the compiled files of Mathlib.
+
+```bash
+git clone https://github.com/AntoineduFresne/Bannai-Bannai-Stanton_Theorem
+cd Bannai-Bannai-Stanton_Theorem
+lake exe cache get
+lake build
+```
+
+The proof contains no `sorry`, and it rests only on the three standard axioms of Lean.
+
+## A possible simplification
+
+The lemma `finite_distance_set_imp_finite_set`, which shows that the set is finite, could be avoided, because it is enough to prove the bound for finite sets. Indeed, if $S$ has $s$ distances, then every finite subset of $S$ has at most $s$ distances, and therefore at most $\binom{d+s}{s}$ elements. Hence $S$ itself is finite and satisfies the bound.
+
+The lemma could also be replaced by a more general statement: in a finite-dimensional normed vector space, every set with finitely many distances is finite.
