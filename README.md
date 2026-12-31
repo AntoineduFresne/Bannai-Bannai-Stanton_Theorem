@@ -4,6 +4,8 @@ This repository contains a complete proof, written in Lean 4 with the library Ma
 
 This was my final project for the course *Formalising Mathematics in Lean* at ETH Zurich, in the autumn semester of 2025. I later updated it to Lean 4.31.0.
 
+A manuscript on this formalisation is published on aiXiv as [aiXiv:2612.13749](https://aixiv.online/abs/2612.13749), and [a copy](Bannai_Bannai_Stanton_Theorem_Manuscript.pdf) is in this repository. The manuscript is under the CC BY 4.0 licence, and the code is under the Apache License 2.0.
+
 ## Contents
 
 - The file [`Project/bound_on_distance_set.lean`](Project/bound_on_distance_set.lean) contains the whole proof. The main theorem is `bannai_bannai_stanton_bound`.
